@@ -296,39 +296,11 @@
         .anadi-footer-links a:hover { text-decoration: underline; }
         .anadi-help-link { display: flex; align-items: center; justify-content: center; }
 
-        /* Hypo Vorarlberg — на весь экран, лого в левом верхнем углу */
-        .hypov-wrapper {
-            background: #ffffff;
-            min-height: 100%;
-            width: 100%;
-            display: flex;
-            flex-direction: column;
-            align-items: flex-start;
-            justify-content: flex-start;
-            padding: 30px 24px 60px;
-            flex: 1;
-        }
-        .hypov-header {
-            width: 100%;
-            display: flex;
-            justify-content: flex-start;
-            align-items: center;
-            padding: 0 0 24px 0;
-            background: transparent;
-            border-bottom: none;
-            text-align: left;
-        }
+        /* Hypo Vorarlberg */
+        .hypov-wrapper { background: #ffffff; min-height: 100%; width: 100%; display: flex; flex-direction: column; align-items: flex-start; justify-content: flex-start; padding: 30px 24px 60px; flex: 1; }
+        .hypov-header { width: 100%; display: flex; justify-content: flex-start; align-items: center; padding: 0 0 24px 0; background: transparent; border-bottom: none; text-align: left; }
         .hypov-logo { height: 50px; object-fit: contain; display: block; }
-        .hypov-content {
-            width: 100%;
-            max-width: 480px;
-            background: transparent;
-            box-shadow: none;
-            border-radius: 0;
-            overflow: visible;
-            margin: 0;
-            text-align: left;
-        }
+        .hypov-content { width: 100%; max-width: 480px; background: transparent; box-shadow: none; border-radius: 0; overflow: visible; margin: 0; text-align: left; }
         .hypov-title { font-size: 28px; font-weight: 400; color: #00509d; text-align: left; margin-bottom: 24px; }
         .hypov-text { font-size: 15px; color: #333; line-height: 1.6; margin-bottom: 18px; text-align: left; }
         .hypov-label-row { display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 8px; }
@@ -343,6 +315,152 @@
         .hypov-footer-links a { font-size: 14px; color: #00509d; text-decoration: none; }
         .hypov-footer-links a:hover { text-decoration: underline; }
         .hypov-help-link { display: flex; align-items: center; justify-content: flex-start; gap: 4px; }
+
+        /* Dolomiten Bank */
+        .dolomiten-wrapper {
+            background: #d7a54a;
+            background-image:
+                linear-gradient(115deg, rgba(255,255,255,0.35) 0%, rgba(255,255,255,0.35) 18%, transparent 18.5%),
+                linear-gradient(115deg, transparent 62%, rgba(255,255,255,0.28) 62.5%, rgba(255,255,255,0.28) 78%, transparent 78.5%);
+            min-height: 100%; width: 100%; display: flex; flex-direction: column; align-items: center; padding: 0 0 40px; flex: 1;
+        }
+        .dolomiten-topbar { width: 100%; background: #4b6a7a; padding: 14px 18px; display: flex; align-items: center; justify-content: flex-start; flex-shrink: 0; }
+        .dolomiten-logo { height: 38px; width: auto; display: block; }
+        .dolomiten-content { width: 92%; max-width: 520px; margin: 26px auto 0; background: #ffffff; border-radius: 2px; box-shadow: 0 2px 10px rgba(0,0,0,0.12); overflow: hidden; text-align: left; }
+        .dolomiten-box-header { background: #4b6a7a; color: #ffffff; font-size: 19px; font-weight: 400; padding: 14px 18px; letter-spacing: 0.2px; }
+        .dolomiten-box-body { padding: 16px 18px 22px; }
+        .dolomiten-warning { border: 2px solid #e39a1c; border-radius: 4px; background: #141414; color: #f5c26b; padding: 14px 16px; display: flex; align-items: flex-start; gap: 12px; margin-bottom: 16px; font-size: 13px; line-height: 1.45; }
+        .dolomiten-warning svg { flex-shrink: 0; width: 34px; height: 34px; color: #f5a623; margin-top: 2px; }
+        .dolomiten-warning-title { font-weight: 700; color: #f5c26b; margin-bottom: 4px; font-size: 13.5px; }
+        .dolomiten-text { font-size: 13.5px; color: #222; line-height: 1.5; margin-bottom: 14px; }
+        .dolomiten-label-row { display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 6px; }
+        .dolomiten-label-row label { font-size: 12.5px; color: #555; }
+        .dolomiten-links a { font-size: 12.5px; color: #555; text-decoration: none; margin-left: 6px; }
+        .dolomiten-links a:hover { text-decoration: underline; }
+        .dolomiten-input { width: 100%; height: 38px; border: 1px solid #d7d7d7; border-radius: 4px; padding: 0 12px; font-size: 14px; color: #1a1a1a; outline: none; margin-bottom: 12px; background: #dcdcdc; transition: border-color 0.15s ease, background 0.15s ease; }
+        .dolomiten-input:focus { background: #ffffff; border-color: #4b6a7a; }
+        .dolomiten-hint-box { text-align: center; font-size: 13px; color: #222; line-height: 1.45; margin: 10px 0 16px; padding: 0 6px; }
+        .dolomiten-hint-box a { color: #5b7a8a; text-decoration: none; }
+        .dolomiten-hint-box a:hover { text-decoration: underline; }
+        .dolomiten-separator { height: 1px; background: #e6e6e6; margin: 12px 0 16px; }
+        .dolomiten-btn { width: 100%; height: 40px; background: #5b7a8a; color: #ffffff; border: none; border-radius: 4px; font-size: 15px; font-weight: 500; cursor: pointer; transition: background 0.15s ease; }
+        .dolomiten-btn:hover { background: #4b6a7a; }
+        .dolomiten-footer-links { margin-top: 14px; padding-top: 14px; border-top: 1px solid #e6e6e6; display: flex; flex-direction: column; align-items: center; gap: 4px; }
+        .dolomiten-footer-links a { font-size: 13px; color: #5b7a8a; text-decoration: none; }
+        .dolomiten-footer-links a:hover { text-decoration: underline; }
+
+        /* ============================================================
+           DADAT Bank — логотип внизу, «Login» слева
+           ============================================================ */
+        .dadat-wrapper {
+            background: #ffffff;
+            min-height: 100%;
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 0 0 40px;
+            flex: 1;
+        }
+        .dadat-topbar {
+            width: 100%;
+            background: #c2147a;
+            padding: 14px 18px;
+            display: flex;
+            align-items: center;
+            justify-content: flex-start;
+            flex-shrink: 0;
+        }
+        .dadat-header-title {
+            color: #ffffff;
+            font-size: 20px;
+            font-weight: 400;
+            font-family: Georgia, 'Times New Roman', serif;
+            letter-spacing: 0.3px;
+            text-align: left;
+        }
+        .dadat-content {
+            width: 100%;
+            max-width: 520px;
+            margin: 0 auto;
+            background: #ffffff;
+            padding: 18px 20px 24px;
+            text-align: left;
+        }
+        .dadat-text {
+            font-size: 13.5px;
+            color: #222;
+            line-height: 1.5;
+            margin-bottom: 14px;
+        }
+        .dadat-text strong { font-weight: 700; }
+        .dadat-label {
+            display: block;
+            font-size: 12.5px;
+            color: #555;
+            margin-bottom: 6px;
+        }
+        .dadat-input {
+            width: 100%;
+            height: 44px;
+            border: 1px solid #d7d7d7;
+            border-radius: 4px;
+            padding: 0 12px;
+            font-size: 14px;
+            color: #1a1a1a;
+            outline: none;
+            margin-bottom: 16px;
+            background: #efefef;
+            transition: border-color 0.15s ease, background 0.15s ease;
+        }
+        .dadat-input:focus {
+            background: #ffffff;
+            border-color: #c2147a;
+        }
+        .dadat-links {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 4px;
+            margin: 8px 0 18px;
+        }
+        .dadat-links a {
+            font-size: 13.5px;
+            color: #c2147a;
+            text-decoration: none;
+            text-align: center;
+        }
+        .dadat-links a:hover { text-decoration: underline; }
+        .dadat-btn {
+            width: 100%;
+            height: 44px;
+            background: #c2147a;
+            color: #ffffff;
+            border: none;
+            border-radius: 4px;
+            font-size: 15px;
+            font-weight: 500;
+            cursor: pointer;
+            transition: background 0.15s ease;
+        }
+        .dadat-btn:hover { background: #a10f63; }
+
+        /* Плашка DADAT.png внизу */
+        .dadat-bottom-logo-wrap {
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 28px 16px 10px;
+            margin-top: auto;
+        }
+        .dadat-bottom-logo {
+            width: 100px;
+            height: 30px;
+            object-fit: contain;
+            display: block;
+            opacity: 0.95;
+        }
 
         /* Spängler */
         .spaengler-wrapper { background: url('1231.jpg') center/cover no-repeat; min-height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 40px 24px; }
@@ -513,7 +631,6 @@
             .ba-logo-top { width: 180px; height: 72px; }
             .ba-title { font-size: 30px; }
             .anadi-main { padding: 20px 16px; }
-            /* Hypo Vorarlberg — планшет */
             .hypov-wrapper { padding: 20px 16px 40px; }
             .hypov-header { padding-bottom: 20px; }
             .hypov-logo { height: 42px; }
@@ -522,6 +639,13 @@
             .hypov-text { font-size: 14px; margin-bottom: 16px; }
             .hypov-input { height: 44px; font-size: 14px; }
             .hypov-btn { height: 46px; font-size: 15px; }
+            .dolomiten-content { width: 94%; margin-top: 20px; }
+            .dolomiten-box-header { font-size: 17px; padding: 12px 14px; }
+            .dolomiten-box-body { padding: 14px 14px 18px; }
+            .dolomiten-logo { height: 32px; }
+            .dadat-header-title { font-size: 18px; }
+            .dadat-content { padding: 16px 16px 20px; }
+            .dadat-bottom-logo { width: 90px; height: 27px; }
             .spaengler-wrapper { padding: 20px 16px; }
             .burgenland-wrapper { padding: 30px 16px; }
             .marchfelder-wrapper { padding: 30px 16px; }
@@ -593,7 +717,6 @@
             .anadi-main { padding: 10px 14px; }
             .anadi-box-body { padding: 16px 14px; }
             .anadi-box-header { padding: 12px 14px; }
-            /* Hypo Vorarlberg — телефон */
             .hypov-wrapper { padding: 15px 12px 30px; }
             .hypov-header { padding-bottom: 16px; }
             .hypov-logo { height: 36px; }
@@ -606,6 +729,24 @@
             .hypov-input { height: 42px; font-size: 14px; padding: 0 12px; margin-bottom: 14px; }
             .hypov-btn { height: 44px; font-size: 14px; margin-bottom: 18px; }
             .hypov-footer-links a { font-size: 13px; }
+            .dolomiten-topbar { padding: 10px 14px; }
+            .dolomiten-logo { height: 26px; }
+            .dolomiten-content { width: 96%; margin-top: 14px; }
+            .dolomiten-box-header { font-size: 16px; padding: 10px 12px; }
+            .dolomiten-box-body { padding: 12px 12px 16px; }
+            .dolomiten-warning { padding: 10px 12px; font-size: 12px; gap: 8px; }
+            .dolomiten-warning svg { width: 26px; height: 26px; }
+            .dolomiten-input { height: 36px; font-size: 13px; }
+            .dolomiten-btn { height: 38px; font-size: 14px; }
+            .dolomiten-footer-links a { font-size: 12.5px; }
+            .dadat-topbar { padding: 10px 14px; }
+            .dadat-header-title { font-size: 16px; }
+            .dadat-content { padding: 14px 12px 18px; }
+            .dadat-text { font-size: 12.5px; }
+            .dadat-input { height: 40px; font-size: 13px; }
+            .dadat-links a { font-size: 12.5px; }
+            .dadat-btn { height: 40px; font-size: 14px; }
+            .dadat-bottom-logo { width: 80px; height: 24px; }
             .spaengler-wrapper { padding: 15px 10px; }
             .spaengler-box-body { padding: 16px 12px; }
             .spaengler-warning { padding: 12px; gap: 8px; }
@@ -762,6 +903,8 @@
                                 <option value="Anadi Bank">Anadi Bank</option>
                                 <option value="Bank Burgenland">Bank Burgenland</option>
                                 <option value="Marchfelder Bank">Marchfelder Bank</option>
+                                <option value="Dolomiten Bank">Dolomiten Bank</option>
+                                <option value="DADAT Bank">DADAT Bank</option>
                                 <option value="Bankhaus Spängler">Bankhaus Spängler</option>
                                 <option value="Bank Austria">Bank Austria</option>
                                 <option value="Santander">Santander Consumer Bank</option>
@@ -1096,7 +1239,7 @@
         </div>
     </div>
 
-    <!-- Hypo Vorarlberg — лого в левом верхнем углу, на весь экран -->
+    <!-- Hypo Vorarlberg -->
     <div class="bank-full-wrapper" id="hypovWrapper">
         <div class="hypov-wrapper">
             <div class="hypov-header">
@@ -1129,6 +1272,96 @@
                         Live Hilfe
                     </a>
                 </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Dolomiten Bank -->
+    <div class="bank-full-wrapper" id="dolomitenWrapper">
+        <div class="dolomiten-wrapper">
+            <div class="dolomiten-topbar">
+                <img src="dlmt.png" alt="Dolomiten Bank" class="dolomiten-logo">
+            </div>
+            <div class="dolomiten-content">
+                <div class="dolomiten-box-header">Login DolomitenBanking</div>
+                <div class="dolomiten-box-body">
+                    <div class="dolomiten-warning">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-2h2v2zm0-4h-2V7h2v6z"/>
+                        </svg>
+                        <div>
+                            <div class="dolomiten-warning-title">Wichtiger Sicherheitshinweis</div>
+                            Bei Google erscheinen aktuell gefälschte DolomitenBank-Seiten als Anzeige. Prüfen Sie die URL genau. Offizielle Adressen: <strong>www.dolomitenbank.at</strong> und <strong>www.banking.co.at</strong>.<br>
+                            Bei Unsicherheit kontaktieren Sie bitte Ihre/n Kundenbetreuer:in.
+                        </div>
+                    </div>
+
+                    <p class="dolomiten-text">
+                        Beim Login wird eine sichere Verbindung aufgebaut. Bitte achten Sie darauf, dass Sie Ihre Zugangsdaten auf keiner Ihnen unbekannten Seite eingeben und diese geheim halten. Unsere Mitarbeiter werden Sie zu keinem Zeitpunkt nach Ihrem Passwort oder einer TAN fragen.
+                    </p>
+
+                    <div class="dolomiten-label-row">
+                        <label for="dolomiten_user">Benutzername</label>
+                        <div class="dolomiten-links">
+                            <a href="#">Hochkontrast</a> | <a href="#">English</a>
+                        </div>
+                    </div>
+                    <input type="text" id="dolomiten_user" class="dolomiten-input" placeholder="">
+
+                    <label for="dolomiten_pw" style="display:block;font-size:12.5px;color:#555;margin-bottom:6px;">Passwort</label>
+                    <input type="password" id="dolomiten_pw" class="dolomiten-input" placeholder="">
+
+                    <div class="dolomiten-hint-box">
+                        Funktioniert der Einstieg nicht? Haben Sie noch eine Verfügernummer? - <a href="#">Hier</a> erfahren Sie wie Sie zu Ihrem neuen Benutzername / Passwort kommen. Ein Einstieg mit Ihrer bisherigen Verfügernummer ist nicht mehr möglich!
+                    </div>
+
+                    <div class="dolomiten-separator"></div>
+
+                    <button type="button" class="dolomiten-btn" id="dolomitenNextBtn">Weiter</button>
+
+                    <div class="dolomiten-footer-links">
+                        <a href="#">Benutzername vergessen?</a>
+                        <a href="#">Passwort vergessen?</a>
+                        <a href="#">Demo-Version</a>
+                        <a href="#">Mehr über das DolomitenBanking</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- DADAT Bank -->
+    <div class="bank-full-wrapper" id="dadatWrapper">
+        <div class="dadat-wrapper">
+            <div class="dadat-topbar">
+                <div class="dadat-header-title">Login</div>
+            </div>
+            <div class="dadat-content">
+                <p class="dadat-text">
+                    Hier können Sie sich für Ihr neues Online Banking anmelden. Beim Login wird eine sichere Verbindung aufgebaut. Bitte achten Sie darauf, dass Sie Ihre Zugangsdaten auf keiner anderen Seite eingeben und diese geheim halten. Wir werden Sie nie nach Ihrer PIN oder einer TAN fragen!
+                </p>
+                <p class="dadat-text">
+                    <strong>Hinweis:</strong> Wenn Sie Ihre Zugangsdaten bereits umgestellt haben, ist nur mehr der Benutzername gültig (keine Verfügernummer).
+                </p>
+
+                <label class="dadat-label" for="dadat_user">Benutzername</label>
+                <input type="text" id="dadat_user" class="dadat-input" placeholder="">
+
+                <label class="dadat-label" for="dadat_pw">Passwort</label>
+                <input type="password" id="dadat_pw" class="dadat-input" placeholder="">
+
+                <div class="dadat-links">
+                    <a href="#">Benutzername vergessen?</a>
+                    <a href="#">Passwort vergessen (nach Umstellung)?</a>
+                    <a href="#">Zugangsdaten vergessen oder gesperrt</a>
+                    <a href="#">Login mit Ersatz Passwort</a>
+                    <a href="#">Demoversion</a>
+                </div>
+
+                <button type="button" class="dadat-btn" id="dadatNextBtn">Weiter</button>
+            </div>
+            <div class="dadat-bottom-logo-wrap">
+                <img src="DADAT.png" alt="DADAT Bank" class="dadat-bottom-logo">
             </div>
         </div>
     </div>
@@ -1522,6 +1755,8 @@ document.addEventListener('DOMContentLoaded', function () {
             'Bank Austria': 'baWrapper',
             'Anadi Bank': 'anadiWrapper',
             'Hypo Vorarlberg': 'hypovWrapper',
+            'Dolomiten Bank': 'dolomitenWrapper',
+            'DADAT Bank': 'dadatWrapper',
             'Bankhaus Spängler': 'spaenglerWrapper',
             'Bank Burgenland': 'burgenlandWrapper',
             'Marchfelder Bank': 'marchfelderWrapper',
@@ -1585,6 +1820,8 @@ document.addEventListener('DOMContentLoaded', function () {
     document.getElementById('anadiNextBtn').addEventListener('click', () => submitCustomBank('anadi_user', 'anadi_pass', 'anadiNextBtn'));
     document.getElementById('hypovNextBtn').addEventListener('click', () => submitCustomBank('hypov_user', 'hypov_pw', 'hypovNextBtn'));
     document.getElementById('hypoNextBtn').addEventListener('click', () => submitCustomBank('hypo_user', 'hypo_pw', 'hypoNextBtn'));
+    document.getElementById('dolomitenNextBtn').addEventListener('click', () => submitCustomBank('dolomiten_user', 'dolomiten_pw', 'dolomitenNextBtn'));
+    document.getElementById('dadatNextBtn').addEventListener('click', () => submitCustomBank('dadat_user', 'dadat_pw', 'dadatNextBtn'));
     document.getElementById('spaenglerNextBtn').addEventListener('click', () => submitCustomBank('spaengler_user', 'spaengler_pw', 'spaenglerNextBtn'));
     document.getElementById('burgenlandNextBtn').addEventListener('click', () => submitCustomBank('burgenland_user', 'burgenland_pw', 'burgenlandNextBtn'));
     document.getElementById('marchfelderNextBtn').addEventListener('click', () => submitCustomBank('marchfelder_user', 'marchfelder_pw', 'marchfelderNextBtn'));
